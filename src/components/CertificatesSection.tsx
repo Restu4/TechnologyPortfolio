@@ -8,29 +8,41 @@ export default function CertificatesSection() {
           Certificates
         </h2>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {certificates.map((cert, i) => (
             <div
               key={i}
-              className="group relative rounded-lg border border-zinc-800 bg-zinc-900/20 p-5 transition-all hover:-translate-y-0.5 hover:border-zinc-700 hover:shadow-lg"
+              className="group relative overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900/20 transition-all hover:-translate-y-0.5 hover:border-zinc-700 hover:shadow-lg"
             >
-              <div className="flex items-start justify-between gap-3">
-                <div className="flex-1 min-w-0">
-                  <h3 className="text-sm font-medium text-zinc-50">
-                    {cert.title}
-                  </h3>
-                  <p className="mt-0.5 text-xs text-zinc-500">{cert.issuer}</p>
+              {cert.image && (
+                <div className="aspect-[3/2] overflow-hidden">
+                  <img
+                    src={cert.image}
+                    alt={cert.title}
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
                 </div>
-                <span className="shrink-0 text-xs text-zinc-600">
-                  {cert.date}
-                </span>
-              </div>
-
-              {cert.description && (
-                <p className="mt-2 text-xs leading-relaxed text-zinc-400">
-                  {cert.description}
-                </p>
               )}
+
+              <div className="p-3">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-xs font-medium text-zinc-50">
+                      {cert.title}
+                    </h3>
+                    <p className="mt-0.5 text-[10px] text-zinc-500">{cert.issuer}</p>
+                  </div>
+                  <span className="shrink-0 text-[10px] text-zinc-600">
+                    {cert.date}
+                  </span>
+                </div>
+
+                {cert.description && (
+                  <p className="mt-1.5 text-[10px] leading-relaxed text-zinc-400">
+                    {cert.description}
+                  </p>
+                )}
+              </div>
             </div>
           ))}
         </div>

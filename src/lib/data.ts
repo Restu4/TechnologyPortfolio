@@ -1,4 +1,4 @@
-export const personalInfo = {
+ export const personalInfo = {
   name: "Mohamad Restu Mutia Sena",
   tagline: "Building Secure, Scalable, and Data-Driven Digital Systems.",
   email: "mrestumutiasena@gmail.com",
@@ -14,6 +14,11 @@ export const about = {
       icon: "shield",
       title: "Security Mindset",
       description: "Building systems with security in mind.",
+    },
+    {
+      icon: "brain",
+      title: "Intelligent Systems",
+      description: "Leveraging AI for smarter decision-making.",
     },
     {
       icon: "code",
@@ -65,7 +70,8 @@ export const projects = {
     impact: "Optimized purchasing decisions and improved operational efficiency.",
     tech: ["React", "TypeScript", "NestJS", "PostgreSQL", "AI Integration"],
     gradient: "from-zinc-800 via-zinc-900 to-black",
-    badge: "In Progress",
+    image: "/SmartProcure.png",
+    link: "https://github.com/Restu4/IntelligentProcurement-SupplyChainManagementPlatform.git",
   },
   featuredGrid: [
     {
@@ -182,6 +188,7 @@ export interface Certificate {
   issuer: string;
   date: string;
   description?: string;
+  image?: string;
 }
 
 export const certificates: Certificate[] = [
@@ -191,6 +198,7 @@ export const certificates: Certificate[] = [
     date: "Aug 2025",
     description:
       "Micro Skill training by KOMDIGI covering fundamental insights into the cybersecurity landscape and professional career paths in the digital industry. Verified by BSrE and BSSN.",
+    image: "/cert/carrer Awarness.jpg",
   },
   {
     title: "BNSP Computer and Network Engineering",
@@ -198,6 +206,7 @@ export const certificates: Certificate[] = [
     date: "May 2024 – May 2027",
     description:
       "Practical exam designing and building network infrastructure for a medium-sized enterprise — topology planning, hardware configuration, IP assignment, and documentation of over 120 devices.",
+    image: "/cert/BNSP Computer Network Engineer.jpg",
   },
   {
     title: "Axelbit Certified Junior Network Engineer",
@@ -205,6 +214,7 @@ export const certificates: Certificate[] = [
     date: "Jan 2024",
     description:
       "Intensive training and competency exam in Mikrotik configuration, network topology design, and small-to-medium scale network infrastructure management.",
+    image: "/cert/Axelbit.jpg",
   },
   {
     title: "Data Analysis Fundamental",
@@ -212,6 +222,7 @@ export const certificates: Certificate[] = [
     date: "Jul 2024",
     description:
       "Intensive training on data cleaning and manipulation using Excel — removing inconsistencies, duplication, and reformatting data for accurate analysis.",
+    image: "/cert/Data Analysis Fundamental.jpg",
   },
   {
     title: "Conditional IF-Else",
@@ -219,6 +230,7 @@ export const certificates: Certificate[] = [
     date: "Jul 2024",
     description:
       "Training on Conditional IF-ELSE and Data Validation to improve data processing quality, minimize input errors, and accelerate analysis.",
+    image: "/cert/IF-Else.jpg",
   },
   {
     title: "Principles of Graphic Design",
@@ -226,6 +238,7 @@ export const certificates: Certificate[] = [
     date: "Oct 2023",
     description:
       "Fundamental principles of graphic design — layout, color, gradients, and professional design terminology for compelling visual communication.",
+    image: "/cert/Graphic Design.jpg",
   },
   {
     title: "Computer Maintenance",
@@ -233,6 +246,7 @@ export const certificates: Certificate[] = [
     date: "Oct 2023 – Oct 2025",
     description:
       "Hardware cleaning, component checks, and thermal paste application for optimal device performance and temperature.",
+    image: "/cert/Maintenance.jpg",
   },
   {
     title: "Hardware Fundamental",
@@ -240,6 +254,23 @@ export const certificates: Certificate[] = [
     date: "Oct 2023 – Oct 2025",
     description:
       "Main computer components — processor, memory, storage, I/O — and reading hardware specifications for system requirements.",
+    image: "/cert/Hardware.jpg",
+  },
+  {
+    title: "Governance, Risk, and Compliance (GRC)",
+    issuer: "Self-Learning",
+    date: "Jul 2026",
+    description:
+      "Explored Governance, Risk, and Compliance (GRC) principles and their role in offensive cybersecurity strategies and organizational security.",
+    image: "/cert/GRC.jpg",
+  },
+  {
+    title: "Open-Source Intelligence (OSINT)",
+    issuer: "Self-Learning",
+    date: "Jul 2026",
+    description:
+      "Learned Open-Source Intelligence (OSINT) techniques for gathering, analyzing, and validating publicly available information during security investigations.",
+    image: "/cert/OSINT.jpg",
   },
 ];
 

@@ -184,93 +184,138 @@ export const skillCategories: Record<string, string[]> = {
 };
 
 export interface Certificate {
+  slug: string;
   title: string;
   issuer: string;
   date: string;
   description?: string;
   image?: string;
+  aspectRatio?: string;
+  credentialUrl?: string;
+  skills?: string[];
 }
 
 export const certificates: Certificate[] = [
   {
+    slug: "career-awareness-cybersecurity",
     title: "Introduction to Cyber Security and Career Awareness",
     issuer: "Kominfo",
     date: "Aug 2025",
     description:
       "Micro Skill training by KOMDIGI covering fundamental insights into the cybersecurity landscape and professional career paths in the digital industry. Verified by BSrE and BSSN.",
     image: "/cert/carrer Awarness.jpg",
+    aspectRatio: "806 / 570",
+    skills: ["Cyber Security Fundamentals", "Career Planning", "Industry Insight"],
   },
   {
+    slug: "bnsp-computer-network-engineering",
     title: "BNSP Computer and Network Engineering",
     issuer: "SMK Negeri 1 Cipanas",
     date: "May 2024 – May 2027",
     description:
       "Practical exam designing and building network infrastructure for a medium-sized enterprise — topology planning, hardware configuration, IP assignment, and documentation of over 120 devices.",
     image: "/cert/BNSP Computer Network Engineer.jpg",
+    aspectRatio: "1240 / 1755",
+    skills: ["Network Design", "Hardware Configuration", "IP Planning", "Technical Documentation"],
   },
   {
+    slug: "axelbit-junior-network-engineer",
     title: "Axelbit Certified Junior Network Engineer",
     issuer: "Axelbit (PT. Axelerasi Bhinneka Teknologi)",
     date: "Jan 2024",
     description:
       "Intensive training and competency exam in Mikrotik configuration, network topology design, and small-to-medium scale network infrastructure management.",
     image: "/cert/Axelbit.jpg",
+    aspectRatio: "1754 / 1241",
+    skills: ["Mikrotik", "Network Topology", "Network Infrastructure Management"],
   },
   {
+    slug: "data-analysis-fundamental",
     title: "Data Analysis Fundamental",
     issuer: "MySkill",
     date: "Jul 2024",
     description:
       "Intensive training on data cleaning and manipulation using Excel — removing inconsistencies, duplication, and reformatting data for accurate analysis.",
     image: "/cert/Data Analysis Fundamental.jpg",
+    aspectRatio: "1500 / 844",
+    skills: ["Microsoft Excel", "Data Cleaning", "Data Manipulation"],
   },
   {
+    slug: "conditional-if-else",
     title: "Conditional IF-Else",
     issuer: "MySkill",
     date: "Jul 2024",
     description:
       "Training on Conditional IF-ELSE and Data Validation to improve data processing quality, minimize input errors, and accelerate analysis.",
     image: "/cert/IF-Else.jpg",
+    aspectRatio: "1500 / 844",
+    skills: ["Conditional Logic", "Data Validation", "Data Processing"],
   },
   {
+    slug: "principles-of-graphic-design",
     title: "Principles of Graphic Design",
     issuer: "Axioo (PT. Tera Data Indonusa)",
     date: "Oct 2023",
     description:
       "Fundamental principles of graphic design — layout, color, gradients, and professional design terminology for compelling visual communication.",
     image: "/cert/Graphic Design.jpg",
+    aspectRatio: "1754 / 1241",
+    skills: ["Layout", "Color Theory", "Visual Communication"],
   },
   {
+    slug: "computer-maintenance",
     title: "Computer Maintenance",
     issuer: "Axioo (PT. Tera Data Indonusa)",
     date: "Oct 2023 – Oct 2025",
     description:
       "Hardware cleaning, component checks, and thermal paste application for optimal device performance and temperature.",
     image: "/cert/Maintenance.jpg",
+    aspectRatio: "1754 / 1241",
+    skills: ["Hardware Maintenance", "Thermal Management", "Component Diagnostics"],
   },
   {
+    slug: "hardware-fundamental",
     title: "Hardware Fundamental",
     issuer: "Axioo (PT. Tera Data Indonusa)",
     date: "Oct 2023 – Oct 2025",
     description:
       "Main computer components — processor, memory, storage, I/O — and reading hardware specifications for system requirements.",
     image: "/cert/Hardware.jpg",
+    aspectRatio: "1754 / 1241",
+    skills: ["Computer Components", "Hardware Specification", "System Requirements"],
   },
   {
+    slug: "governance-risk-compliance",
     title: "Governance, Risk, and Compliance (GRC)",
     issuer: "Self-Learning",
     date: "Jul 2026",
     description:
       "Explored Governance, Risk, and Compliance (GRC) principles and their role in offensive cybersecurity strategies and organizational security.",
     image: "/cert/GRC.jpg",
+    aspectRatio: "1754 / 1170",
+    skills: ["Governance", "Risk Management", "Compliance"],
   },
   {
+    slug: "open-source-intelligence",
     title: "Open-Source Intelligence (OSINT)",
     issuer: "Self-Learning",
     date: "Jul 2026",
     description:
       "Learned Open-Source Intelligence (OSINT) techniques for gathering, analyzing, and validating publicly available information during security investigations.",
     image: "/cert/OSINT.jpg",
+    aspectRatio: "1754 / 1170",
+    skills: ["OSINT", "Information Gathering", "Data Validation"],
+  },
+  {
+    slug: "high-severity-bug-anthropic",
+    title: "How I Found a High Severity Bug in Anthropic & Earned USD 3700",
+    issuer: "Merdeka Siber",
+    date: "Jul 2026",
+    description:
+      "Learned about real-world vulnerability discovery and bug bounty practices through a case study of identifying a high-severity security vulnerability.",
+    image: "/cert/Bug.jpg",
+    aspectRatio: "1754 / 1170",
+    skills: ["Bug Bounty", "Vulnerability Discovery", "Security Research"],
   },
 ];
 
